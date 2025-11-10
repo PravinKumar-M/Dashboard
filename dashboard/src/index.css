@@ -1,0 +1,17 @@
+ 
+.dashboard.dark {
+  height: 1000px;
+  width: 100%;
+  background-color:black;
+  background-size: cover;
+  color: aliceblue;
+}
+.login{
+  margin-top: 250px;
+ 
+}
+button{
+  background-color: aqua;
+}
+ 
+ 
